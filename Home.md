@@ -1,1 +1,1 @@
-Welcome to the Industrial-electrical-installation-work wiki!
+Welcome to the Industrial-electrical-installation-work 
